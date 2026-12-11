@@ -1,0 +1,75 @@
+/* Editorial photography with animated linework kept outside the image. */
+.ring-visual {
+  background: #101218;
+  border-radius: 12px;
+  box-shadow: 0 24px 72px #020a1570;
+}
+.ring-art {
+  overflow: hidden;
+  background: #101218;
+  border-radius: inherit;
+}
+.ring-art img {
+  mask-image: none;
+  object-fit: cover;
+}
+.ring-visual .ring-orbit { display: none; }
+.motion-ready .ring-art {
+  transform: none;
+}
+.motion-ready .ring-art img {
+  transform: translateX(calc(3% - 6% * var(--scene-progress))) scale(calc(1.08 + .1 * var(--scene-progress)));
+}
+.craft-frames figcaption {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  align-items: center;
+  column-gap: .75rem;
+}
+.craft-sketch {
+  grid-row: span 2;
+  width: 3rem;
+  height: 3rem;
+  stroke: #315987;
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.craft-sketch path { stroke-dasharray: 230; }
+.flight-echo {
+  fill: none;
+  stroke: #b6ddff;
+  stroke-width: 2.5;
+  opacity: .55;
+}
+.motion-ready .flight-departure-echo { opacity: calc(.8 - .6 * var(--scene-progress)); }
+.motion-ready .flight-arrival-echo { opacity: calc(.15 + .75 * var(--scene-progress)); }
+.motion-ready .flight-echo {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(calc(.6 + .6 * var(--scene-progress)));
+}
+@supports (animation-timeline: view()) {
+  .motion-ready .craft-sketch path {
+    animation: draw-craft-sketch linear both;
+    animation-timeline: view();
+    animation-range: entry 5% cover 28%;
+  }
+  .motion-ready .craft-frames figure > div {
+    animation: open-craft-frame linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+  }
+  @keyframes draw-craft-sketch {
+    from { stroke-dashoffset: 230; }
+    to { stroke-dashoffset: 0; }
+  }
+  @keyframes open-craft-frame {
+    from { clip-path: inset(6% 8% 12% round 12px); }
+    to { clip-path: inset(0 round 8px); }
+  }
+}
+
+.craft-frames .craft-rough-photo { object-position: 50% 68%; }
+
+.craft-frames .craft-set-photo { object-position: 50% 46%; }
