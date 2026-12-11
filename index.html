@@ -12,11 +12,11 @@
 <meta property="og:title" content="Asteria Ceylon — Closer to the source">
 <meta property="og:description" content="Ceylon gemstones, direct from Sri Lanka to New Zealand. Wholesale and retail enquiries.">
 <meta property="og:url" content="https://asteriaceylon.com/">
-<meta property="og:image" content="https://asteriaceylon.com/assets/gemstone-collection.webp">
+<meta property="og:image" content="https://asteriaceylon.com/assets/blue-sapphire-pair.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/asteria-serif.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/asteria-sans.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="site.css">
 <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('asteria-reduced-motion')==='true')document.documentElement.classList.add('motion-off')}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Asteria Ceylon","url":"https://asteriaceylon.com/","logo":"https://asteriaceylon.com/assets/logo-navy.webp","email":"info@asteriaceylon.com","founder":{"@type":"Person","name":"Sunera Hewage"},"description":"Sri Lankan gemstone wholesale and retail supplier, direct to New Zealand.","areaServed":["NZ","LK"],"contactPoint":[{"@type":"ContactPoint","telephone":"+64-20-437-7733","contactType":"sales","areaServed":"NZ"},{"@type":"ContactPoint","telephone":"+94-70-634-5930","contactType":"sales","areaServed":"LK"}]}</script>
@@ -24,7 +24,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header" data-over="dark">
+<header class="site-header">
   <a class="brand" href="#top" aria-label="Asteria Ceylon, back to top">
     <img class="brand-light" src="assets/logo-white.webp" alt="" width="560" height="284">
     <img class="brand-dark" src="assets/logo-navy.webp" alt="" width="560" height="284">
@@ -42,43 +42,17 @@
 
 <main id="main">
 
-<!-- Hero: the live sapphire -->
-<section class="hero" id="top" aria-labelledby="hero-title" data-tone="dark">
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <p class="hero-kicker">Sri Lankan gemstones for wholesale and retail</p>
-      <h1 id="hero-title">
-        <span class="line"><span>Closer to</span></span>
-        <span class="line"><span>the source.</span></span>
-        <span class="line line-soft"><span>Closer to Aotearoa.</span></span>
-      </h1>
-      <p class="hero-intro">Exceptional gemstones, direct from the mines of Sri Lanka. Asteria Ceylon brings them straight to New Zealand’s jewellers and private clients.</p>
-      <div class="hero-actions">
-        <a class="btn btn-light" href="#contact">Start a conversation</a>
-        <a class="link-light" href="#gemstones">Explore the collection</a>
-      </div>
-    </div>
-
-    <figure class="gem-stage" aria-describedby="gem-note">
-      <div class="gem-rings" aria-hidden="true"><i></i><i></i></div>
-      <img class="gem-fallback" src="assets/blue-sapphire.webp" alt="An oval blue sapphire" width="1200" height="800">
-      <canvas class="gem-canvas" width="720" height="720" aria-hidden="true"></canvas>
-      <figcaption>
-        <div class="gem-colours" role="group" aria-label="Sapphire colour" hidden>
-          <button type="button" data-colour="blue" aria-pressed="true"><i style="--c:#2f6fd6"></i>Blue</button>
-          <button type="button" data-colour="pink" aria-pressed="false"><i style="--c:#e2508e"></i>Pink</button>
-          <button type="button" data-colour="yellow" aria-pressed="false"><i style="--c:#f0a830"></i>Yellow</button>
-        </div>
-        <span id="gem-note" class="gem-note">Illustrative render. Move your cursor or drag to turn the stone.</span>
-      </figcaption>
-    </figure>
+<!-- Hero: kept as the original opening -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <svg class="hero-facets" viewBox="0 0 520 520" fill="none" aria-hidden="true"><path d="M260 25 455 140 455 365 260 490 65 365 65 140Z"/><path d="m260 25 105 165-105 125L155 190Zm195 115-90 50 90 175-195-50L65 365l90-175-90-50M260 490V315M65 140l195-115 195 115M155 190h210"/></svg>
+  <div class="hero-copy">
+    <p class="hero-eyebrow">SRI LANKAN GEMSTONES · WHOLESALE &amp; RETAIL</p>
+    <h1 id="hero-title"><span>Closer to</span><span>the source.</span><em>Closer to Aotearoa.</em></h1>
+    <p class="hero-intro">Exceptional gemstones, direct from the mines of Sri Lanka. Discover Asteria Ceylon — bringing them directly to New Zealand.</p>
+    <a class="hero-button" href="#contact">Start a conversation</a><a class="hero-link" href="#gemstones">Explore the collection</a>
   </div>
-  <ul class="hero-facts" aria-label="At a glance">
-    <li>Rooted in Sri Lanka</li>
-    <li>Direct to New Zealand</li>
-    <li>Trade enquiries welcome</li>
-  </ul>
+  <figure class="hero-image"><img src="assets/blue-sapphire-pair.jpg" alt="Two vivid blue sapphires displayed in a wooden gemstone tray" width="1368" height="1824" fetchpriority="high"></figure>
+  <div class="hero-bottom"><span>ROOTED IN SRI LANKA</span><span>DIRECT TO NEW ZEALAND</span><span>TRADE ENQUIRIES WELCOME</span></div>
 </section>
 
 <!-- Story and founder -->
@@ -109,9 +83,6 @@
       </div>
       <a class="link" href="#contact">Speak with Sunera</a>
     </div>
-    <figure class="founder-stones media-reveal">
-      <img src="assets/blue-sapphire-pair.webp" alt="Two vivid blue sapphires in a wooden gemstone tray" width="1100" height="1467" loading="lazy">
-    </figure>
   </div>
 </section>
 
