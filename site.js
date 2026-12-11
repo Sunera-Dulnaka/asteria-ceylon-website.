@@ -82,6 +82,7 @@
     ticking = false;
     updateHeader();
     if (reduce) { journey.style.setProperty('--p', 1); placePlane(1); ring.style.setProperty('--p', 1); craft.style.setProperty('--craft', 1); return; }
+    hero.style.setProperty('--hero-shift', `${Math.min(60, scrollY * .08).toFixed(1)}px`);
     ring.style.setProperty('--p', progress(ring).toFixed(4));
     const jp = clamp(progress(journey) * 1.15);
     journey.style.setProperty('--p', jp.toFixed(4)); placePlane(jp);
@@ -108,7 +109,7 @@
   motionListeners.push(() => films.forEach(syncFilm));
 
   /* ---------- Button light follows the cursor ---------- */
-  $$('.btn').forEach(btn => btn.addEventListener('pointermove', e => {
+  $$('.btn, .cta-primary').forEach(btn => btn.addEventListener('pointermove', e => {
     const r = btn.getBoundingClientRect();
     btn.style.setProperty('--mx', `${e.clientX - r.left}px`);
     btn.style.setProperty('--my', `${e.clientY - r.top}px`);
